@@ -1,0 +1,34 @@
+/*
+  Content-Security-Policy: default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://player.bilibili.com; media-src 'self'; manifest-src 'self'; worker-src 'none'
+  Permissions-Policy: accelerometer=(), autoplay=(self "https://www.youtube-nocookie.com" "https://player.bilibili.com"), camera=(), encrypted-media=(self "https://www.youtube-nocookie.com" "https://player.bilibili.com"), fullscreen=(self "https://www.youtube-nocookie.com" "https://player.bilibili.com"), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), picture-in-picture=(self "https://www.youtube-nocookie.com" "https://player.bilibili.com"), usb=()
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  X-Robots-Tag: noindex, nofollow, noarchive
+
+/
+  Cache-Control: no-cache, must-revalidate
+
+/index.html
+  Cache-Control: no-cache, must-revalidate
+
+/desktop.html
+  Cache-Control: no-cache, must-revalidate
+
+/accessible.html
+  Cache-Control: no-cache, must-revalidate
+
+/app.js
+  Cache-Control: no-cache, must-revalidate
+
+/data.js
+  Cache-Control: no-cache, must-revalidate
+
+/styles.css
+  Cache-Control: no-cache, must-revalidate
+
+/manifest.webmanifest
+  Cache-Control: no-cache, must-revalidate
+
+/assets/*
+  Cache-Control: public, max-age=604800

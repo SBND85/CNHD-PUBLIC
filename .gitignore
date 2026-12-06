@@ -1,0 +1,4 @@
+.firebase/
+.firebaserc
+.env
+.env.*
