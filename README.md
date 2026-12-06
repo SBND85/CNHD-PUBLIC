@@ -24,7 +24,8 @@ Viewports 860px and wider open the desktop story. Add `?view=mobile` to stay on 
 - `data.js` — story copy, figures, and sources
 - `app.js` — scenes, video, and navigation
 - `styles.css` — layout
-- `assets/` — images and the header mark
+- `assets/brand/` — header mark
+- `assets/story-images-*.js` — pictures used on the pages
 
 ## License
 
