@@ -1,0 +1,18 @@
+{
+  "name": "추격의 속도: 중국 조선업은 어디까지 왔나",
+  "short_name": "추격의 속도",
+  "description": "규모·자동화·피지컬 AI·고부가 진입을 살펴보는 모바일 다큐멘터리",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#06110d",
+  "theme_color": "#06110d",
+  "icons": [
+    {
+      "src": "assets/brand/hd-forward-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

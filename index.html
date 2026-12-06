@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06110d">
+  <meta name="description" content="중국 조선업의 규모, 자동화, 로봇과 AI, 고난도 선박 진입을 쉬운 용어와 영상·근거로 살펴보는 모바일 다큐멘터리">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; frame-src https://www.youtube-nocookie.com https://player.bilibili.com; connect-src 'self'; media-src 'self'; manifest-src 'self'; worker-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none';">
+  <title>피지컬 AI 시대: 앞서가는 중국, 속도를 높여야 할 한국 조선업</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/brand/hd-forward-mark.svg" type="image/svg+xml">
+  <script src="experience-router.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/story-images-1.js" defer></script>
+  <script src="assets/story-images-2.js" defer></script>
+  <script src="assets/story-images-3.js" defer></script>
+  <script src="assets/story-images-4.js" defer></script>
+  <script src="assets/story-images-5.js" defer></script>
+  <script src="assets/story-images-6.js" defer></script>
+  <script src="assets/story-images-7.js" defer></script>
+  <script src="assets/story-images-8.js" defer></script>
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-experience="mobile">
+  <a class="skip-link" href="#story">본문으로 이동</a>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#scene-overview" aria-label="처음 화면으로 이동">
+      <img class="brand__mark" src="assets/brand/hd-forward-mark.svg" alt="">
+      <span class="brand__editorial">
+        <strong>피지컬 AI 시대: 앞서가는 중국, 속도를 높여야 할 한국 조선업</strong>
+      </span>
+    </a>
+
+    <div class="header-status">
+      <span id="activeAct">프롤로그</span>
+      <span class="header-status__count"><span id="activeIndex">01</span>/<span id="totalScenes">18</span></span>
+    </div>
+
+    <span class="visually-hidden" id="sceneAnnouncement" aria-live="polite"></span>
+
+    <button class="icon-button menu-button" id="menuButton" type="button" aria-label="전체 메뉴 열기" aria-controls="navigationDialog" aria-expanded="false">
+      <span class="menu-button__lines" aria-hidden="true"></span>
+    </button>
+
+    <div class="reading-progress" aria-hidden="true">
+      <span id="readingProgress"></span>
+    </div>
+  </header>
+
+  <nav class="bottom-nav" aria-label="장면 이동">
+    <button class="bottom-nav__control" id="previousScene" type="button" aria-label="이전 장면">
+      <span aria-hidden="true">‹</span>
+    </button>
+    <div class="bottom-nav__status">
+      <strong id="storyNavIndex">01/18</strong>
+      <span id="storyNavAct">프롤로그</span>
+    </div>
+    <button class="bottom-nav__control" id="nextScene" type="button" aria-label="다음 장면">
+      <span aria-hidden="true">›</span>
+    </button>
+  </nav>
+
+  <main class="story" id="story" tabindex="-1" aria-label="피지컬 AI 시대: 앞서가는 중국, 속도를 높여야 할 한국 조선업 웹 다큐멘터리">
+    <section class="story-fallback" role="status">
+      <p>리포트 데이터를 불러오지 못했습니다.</p>
+      <a href="">다시 불러오기</a>
+      <a href="accessible.html">텍스트판으로 읽기</a>
+    </section>
+  </main>
+
+  <dialog class="sheet-dialog" id="navigationDialog" aria-labelledby="navigationTitle">
+    <section class="sheet">
+      <header class="sheet__header">
+        <div>
+          <p class="sheet__eyebrow">STORY MAP</p>
+          <h2 id="navigationTitle">장면과 용어</h2>
+        </div>
+        <button class="icon-button close-button" type="button" data-close-dialog aria-label="메뉴 닫기">×</button>
+      </header>
+      <div class="sheet__body" id="navigationContent"></div>
+      <footer class="sheet__footer">
+        <button class="text-button" id="shareButton" type="button">리포트 공유</button>
+      </footer>
+    </section>
+  </dialog>
+
+  <dialog class="video-dialog" id="videoDialog" aria-labelledby="videoTitle">
+    <section class="video-shell">
+      <header class="video-shell__header">
+        <div>
+          <p class="video-shell__publisher" id="videoPublisher"></p>
+          <h2 id="videoTitle"></h2>
+        </div>
+        <button class="icon-button close-button close-button--video" id="videoCloseButton" type="button" aria-label="영상 닫기">×</button>
+      </header>
+      <div class="video-frame" id="videoFrame">
+        <div class="video-loading" aria-live="polite">영상 불러오는 중</div>
+      </div>
+        <div class="video-player-actions" id="videoActions"></div>
+      <div class="video-shell__meta">
+        <p id="videoSummary"></p>
+        <p class="scope-line" id="videoScope"></p>
+        <div id="videoGuide" hidden></div>
+      </div>
+    </section>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <p class="noscript">JavaScript 없이도 <a href="accessible.html">텍스트판</a>에서 전체 내용을 읽을 수 있습니다.</p>
+  </noscript>
+</body>
+</html>
